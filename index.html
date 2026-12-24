@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Compare flights and hotels around the world with CANGO.">
+<title>CANGO — Find your way</title>
+<style>
+:root{--ink:#14213d;--blue:#1769e0;--pale:#f3f7ff;--muted:#64748b;--line:#dce5f2}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif;color:var(--ink);background:#fff}
+header{height:76px;display:flex;align-items:center;justify-content:space-between;max-width:1120px;padding:0 24px;margin:auto}
+.logo{font-size:29px;font-weight:900;letter-spacing:-1.5px;color:var(--blue)}nav a{color:var(--ink);text-decoration:none;margin-left:24px;font-size:14px;font-weight:650}
+.hero{background:linear-gradient(135deg,#f2f7ff,#e8f1ff);padding:76px 24px 90px}
+.wrap{max-width:1050px;margin:auto}.eyebrow{color:var(--blue);font-weight:800;letter-spacing:1.5px;font-size:12px;text-transform:uppercase}
+h1{font-size:clamp(36px,6vw,60px);line-height:1.04;letter-spacing:-2px;margin:14px 0}
+.sub{font-size:18px;color:var(--muted);max-width:580px;line-height:1.6}
+.panel{margin-top:36px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 18px 55px #17345c12}
+.tabs{display:flex;gap:8px;margin-bottom:20px}.tab{border:0;background:#f1f5fb;padding:11px 20px;border-radius:999px;font-weight:750;color:#52627a;cursor:pointer}.tab.active{background:var(--blue);color:white}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.field label{display:block;font-size:12px;font-weight:750;color:var(--muted);margin:0 0 8px 3px}.field input,.field select{width:100%;border:1px solid var(--line);border-radius:11px;padding:14px 12px;font:inherit;color:var(--ink);background:white;min-width:0}
+.search{border:0;border-radius:11px;background:var(--blue);color:white;font-weight:800;font-size:15px;padding:14px 20px;cursor:pointer;width:100%;margin-top:21px}.search:hover{filter:brightness(.94)}
+.note{font-size:12px;color:var(--muted);margin:14px 2px 0;line-height:1.5}
+section{padding:64px 24px}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}.feature{border:1px solid var(--line);border-radius:16px;padding:22px}.feature b{display:block;margin-bottom:8px}.feature p{color:var(--muted);font-size:14px;line-height:1.6;margin:0}
+footer{background:#101d35;color:#dbe6f8;padding:28px 24px;text-align:center;font-size:13px}
+.hidden{display:none!important}
+@media(max-width:760px){header{height:66px}nav a{margin-left:12px}.hero{padding:52px 18px 64px}.grid{grid-template-columns:1fr 1fr}.features{grid-template-columns:1fr}.panel{padding:16px}}
+@media(max-width:440px){nav a{font-size:12px;margin-left:8px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="logo">CANGO</div><nav><a href="#search">Search</a><a href="#how">How it works</a></nav></header>
+<main>
+<div class="hero"><div class="wrap">
+<div class="eyebrow">Travel smarter</div>
+<h1>Where will you<br>go next?</h1>
+<p class="sub">Compare travel options and discover great-value flights and stays around the world.</p>
+<div class="panel" id="search">
+<div class="tabs"><button class="tab active" id="flightTab" type="button">✈ Flights</button><button class="tab" id="hotelTab" type="button">▣ Hotels</button></div>
+<form id="flightForm">
+<div class="grid">
+<div class="field"><label for="origin">From</label><input id="origin" placeholder="Lima (LIM)" required></div>
+<div class="field"><label for="destination">To</label><input id="destination" placeholder="Where to?" required></div>
+<div class="field"><label for="depart">Departure</label><input id="depart" type="date" required></div>
+<div class="field"><label for="return">Return</label><input id="return" type="date"></div>
+</div>
+<button class="search" type="submit">Compare flights</button>
+</form>
+<form id="hotelForm" class="hidden">
+<div class="grid">
+<div class="field"><label for="city">Destination</label><input id="city" placeholder="City or hotel" required></div>
+<div class="field"><label for="checkin">Check-in</label><input id="checkin" type="date" required></div>
+<div class="field"><label for="checkout">Check-out</label><input id="checkout" type="date" required></div>
+<div class="field"><label for="guests">Guests</label><select id="guests"><option>1 guest</option><option selected>2 guests</option><option>3 guests</option><option>4 guests</option><option>5+ guests</option></select></div>
+</div>
+<button class="search" type="submit">Compare hotels</button>
+</form>
+<p class="note">CANGO is an independent comparison platform. When you choose an offer, you may be redirected to a travel provider to complete your booking. Some links may earn us a commission.</p>
+</div></div></div>
+<section id="how"><div class="wrap"><div class="eyebrow">Simple and clear</div><h2>Travel planning, made easier.</h2>
+<div class="features">
+<div class="feature"><b>Compare options</b><p>Explore available travel offers in one place instead of checking every provider separately.</p></div>
+<div class="feature"><b>Choose your deal</b><p>Review the provider's final price, baggage rules, cancellation terms and conditions.</p></div>
+<div class="feature"><b>Book with the provider</b><p>Complete your reservation securely on the airline, hotel or booking partner's website.</p></div>
+</div></div></section>
+</main>
+<footer>© 2026 CANGO · Travel smarter</footer>
+<script>
+const ft=document.getElementById('flightTab'), ht=document.getElementById('hotelTab'), ff=document.getElementById('flightForm'), hf=document.getElementById('hotelForm');
+ft.onclick=()=>{ft.classList.add('active');ht.classList.remove('active');ff.classList.remove('hidden');hf.classList.add('hidden')};
+ht.onclick=()=>{ht.classList.add('active');ft.classList.remove('active');hf.classList.remove('hidden');ff.classList.add('hidden')};
+ff.onsubmit=e=>{e.preventDefault();alert('The CANGO demo is ready. Next step: connect an approved flight affiliate search provider.')};
+hf.onsubmit=e=>{e.preventDefault();alert('The CANGO demo is ready. Next step: connect an approved hotel affiliate search provider.')};
+</script>
+</body></html>
