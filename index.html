@@ -1,1 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Compare flights and hotels around the world with CANGO.">
+<title>CANGO — Find your way</title>
+
+<!-- TRAVELPAYOUTS TRACKING -->
+<script>
+(function () {
+  var script = document.createElement("script");
+  script.async = true;
+  script.setAttribute("data-cmp-ab", "2");
+  script.src = "https://emrldtp.cc/NjI0MzI2.js?t=624326";
+  document.head.appendChild(script);
+})();
+</script>
+
+<style>
+:root {
+  --ink: #14213d;
+  --blue: #1769e0;
+  --muted: #64748b;
+  --line: #dce5f2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  color: var(--ink);
+  background: #ffffff;
+}
+
+header {
+  height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1120px;
+  padding: 0 24px;
+  margin: auto;
+}
+
+.logo {
+  font-size: 29px;
+  font-weight: 900;
+  letter-spacing: -1.5px;
+  color: var(--blue);
+}
+
+nav a {
+  color: var(--ink);
+  text-decoration: none;
+  margin-left: 24px;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.hero {
+  background: linear-gradient(135deg, #f2f7ff, #e8f1ff);
+  padding: 76px 24px 90px;
+}
+
+.wrap {
+  max-width: 1050px;
+  margin: auto;
+}
+
+.eyebrow {
+  color: var(--blue);
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+h1 {
+  font-size: clamp(36px, 6vw, 60px);
+  line-height: 1.04;
+  letter-spacing: -2px;
+  margin: 14px 0;
+}
+
+.sub {
+  font-size: 18px;
+  color: var(--muted);
+  max-width: 580px;
+  line-height: 1.6;
+}
+
+.panel {
+  margin-top: 36px;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 22px;
+  box-shadow: 0 18px 55px #17345c12;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.tab {
+  border: 0;
+  background: #f1f5fb;
+  padding: 11px 20px;
+  border-radius: 999px;
+  font-weight: 750;
+  color: #52627a;
+  cursor: pointer;
+}
+
+.tab.active {
+  background: var(--blue);
+  color: white;
+}
+
+.widget-area {
+  width: 100%;
+  min-height: 180px;
+  overflow: visible;
+}
+
+.hotel-section {
+  padding: 12px 0;
+}
+
+.hotel-section p {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.note {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 18px 2px 0;
+  line-height: 1.5;
+}
+
+section {
+  padding: 64px 24px;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 26px;
+}
+
+.feature {
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 22px;
+}
+
+.feature b {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.feature p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+footer {
+  background: #101d35;
+  color: #dbe6f8;
+  padding: 28px 24px;
+  text-align: center;
+  font-size: 13px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+@media(max-width: 760px) {
+  header {
+    height: 66px;
+  }
+
+  nav a {
+    margin-left: 12px;
+  }
+
+  .hero {
+    padding: 52px 18px 64px;
+  }
+
+  .features {
+    grid-template-columns: 1fr;
+  }
+
+  .panel {
+    padding: 16px;
+  }
+}
+
+@media(max-width: 440px) {
+  nav a {
+    font-size: 12px;
+    margin-left: 8px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">CANGO</div>
+  <nav>
+    <a href="#search">Search</a>
+    <a href="#how">How it works</a>
+  </nav>
+</header>
+
+<main>
+
+<div class="hero">
+<div class="wrap">
+
+<div class="eyebrow">Travel smarter</div>
+
+<h1>Where will you<br>go next?</h1>
+
+<p class="sub">
+Compare travel options and discover great-value flights and stays around the world.
+</p>
+
+<div class="panel" id="search">
+
+<div class="tabs">
+<button class="tab active" id="flightTab" type="button">
+✈ Flights
+</button>
+
+<button class="tab" id="hotelTab" type="button">
+▣ Hotels
+</button>
+</div>
+
+<!-- FLIGHT SEARCH WIDGET -->
+<div id="flightWidget" class="widget-area">
+
 <script async src="https://tpembd.com/content?currency=usd&trs=624326&shmarker=829157&powered_by=true&locale=en&show_header=true&limit=4&primary_color=00AE98&results_background_color=FFFFFF&form_background_color=FFFFFF&campaign_id=111&promo_id=4478" charset="utf-8"></script>
+
+</div>
+
+<!-- HOTEL SECTION -->
+<div id="hotelSection" class="hotel-section hidden">
+
+<h3>Hotel Search</h3>
+
+<p>
+Discover hotels around the world. Hotel search integration is coming soon.
+</p>
+
+</div>
+
+<p class="note">
+CANGO is an independent comparison platform. When you choose an offer, you may be redirected to a travel provider to complete your booking. Some links may earn us a commission.
+</p>
+
+</div>
+</div>
+</div>
+
+<section id="how">
+<div class="wrap">
+
+<div class="eyebrow">Simple and clear</div>
+
+<h2>Travel planning, made easier.</h2>
+
+<div class="features">
+
+<div class="feature">
+<b>Compare options</b>
+<p>
+Explore available travel offers in one place instead of checking every provider separately.
+</p>
+</div>
+
+<div class="feature">
+<b>Choose your deal</b>
+<p>
+Review the provider's final price, baggage rules, cancellation terms and conditions.
+</p>
+</div>
+
+<div class="feature">
+<b>Book with the provider</b>
+<p>
+Complete your reservation securely on the airline, hotel or booking partner's website.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+</main>
+
+<footer>
+© 2026 CANGO · Travel smarter
+</footer>
+
+<script>
+const flightTab = document.getElementById("flightTab");
+const hotelTab = document.getElementById("hotelTab");
+const flightWidget = document.getElementById("flightWidget");
+const hotelSection = document.getElementById("hotelSection");
+
+flightTab.addEventListener("click", function() {
+  flightTab.classList.add("active");
+  hotelTab.classList.remove("active");
+  flightWidget.classList.remove("hidden");
+  hotelSection.classList.add("hidden");
+});
+
+hotelTab.addEventListener("click", function() {
+  hotelTab.classList.add("active");
+  flightTab.classList.remove("active");
+  hotelSection.classList.remove("hidden");
+  flightWidget.classList.add("hidden");
+});
+</script>
+
+</body>
+</html>
